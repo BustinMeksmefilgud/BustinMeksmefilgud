@@ -11,22 +11,22 @@ class ContactMe extends Component{
             socials: [
                 {
                     name: 'Linkedin',
-                    imageSrc: './assets/img/linkedin.png',
+                    imageSrc: './assets/img/socials/linkedin.png',
                     link: 'https://www.linkedin.com/in/sebastian-seth-escarro-197b90250/'
                 },
                 {
                     name: 'Facebook',
-                    imageSrc: './assets/img/facbook.png',
+                    imageSrc: './assets/img/socials/facebook.png',
                     link: 'https://www.facebook.com/sebastianseth.escarro'
                 },
                 {
                     name: 'Github',
-                    imageSrc: './assets/img/gitdown.png',
+                    imageSrc: './assets/img/socials/github.png',
                     link: 'https://github.com/BustinMeksmefilgud'
                 },
                 {
                     name: 'Telegram',
-                    imageSrc: './assets/img/telegram.png',
+                    imageSrc: './assets/img/socials/telegram.png',
                     link: 'https://t.me/Sebustin'
                 }
             ]

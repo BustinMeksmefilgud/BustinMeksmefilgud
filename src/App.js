@@ -66,7 +66,7 @@ class App extends Component {
               </div>
             <p class="lg:flex hidden fixed items-center group-hover:animate-bounce">
                 <img
-                    src="./assets/img/log.png"
+                    src="./assets/img/branding/logo.png"
                     class="xl:animate-pulse"
                     alt="logo"
                     height="100"
@@ -105,7 +105,7 @@ class App extends Component {
             <div className="navbar-end">
             <p class="flex lg:hidden items-center mt-5">
                   <img
-                    src="./assets/img/log.png"
+                    src="./assets/img/branding/logo.png"
                     class="animate-bounce"
                     alt="logo"
                     height="100"
